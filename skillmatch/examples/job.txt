@@ -1,0 +1,4 @@
+Junior Full-Stack Developer — fictional job listing
+
+We are looking for a computer science graduate with Python, JavaScript, React, HTML, CSS, SQL and PostgreSQL. Experience with REST APIs, Flask, Git, Docker and unit testing is desirable. Familiarity with AWS and CI/CD is a plus.
+Responsibilities: build accessible web applications, design REST APIs, write automated tests, collaborate with a team, and maintain reliable data storage. Demonstrate projects and problem-solving skills.

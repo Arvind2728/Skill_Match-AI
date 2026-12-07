@@ -1,0 +1,5 @@
+Aarav Sharma — Computer Science Student (fictional example)
+
+Education: B.Tech in Computer Science, 2027.
+Technical skills: Python, JavaScript, HTML, CSS, SQL, SQLite, Git, GitHub, Flask, Pandas and NumPy.
+Projects: Developed a Flask web application for campus event management, implemented REST APIs and SQL queries, and wrote unit tests with pytest. Built a data visualization dashboard with Pandas. Used Git for version control and collaborated on a team project.

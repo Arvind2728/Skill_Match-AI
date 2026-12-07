@@ -1,0 +1,1 @@
+"""SkillMatch application package."""
